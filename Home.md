@@ -1,4 +1,4 @@
-[[images/DocumentationCover.png]]
+![Cover](images/DocumentationCover.png)
 
 <a name="intro" />
 
