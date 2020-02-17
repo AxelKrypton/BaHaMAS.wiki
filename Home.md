@@ -1,8 +1,6 @@
-![Cover](images/DocumentationCover.png)
-
 <a name="intro" />
 
-## Introduction
+# Introduction
 
 Each supercomputer has a job scheduler which automatically controls the execution of programs.
 Therefore, the typical way to run a simulation on a cluster is to write a job-script and to submit it.
@@ -15,9 +13,11 @@ To resume a simulation from the last or from a previous checkpoint another job-s
 Again, doing this manually and in an efficient way is definitely not feasible and automatic tools are unquestionably needed.
 These are part of the reasons that led us to develop BaHaMAS, a ***Ba**sh **Ha**ndler to **M**onitor and **A**dministrate **S**imulations*.
 
+![Cover](images/DocumentationCover.png)
+
 <a name="philosophy" />
 
-## The philosophy behind the code
+# The philosophy behind the code
 
 > *« Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live. »*
 
