@@ -1,29 +1,19 @@
-## Using BaHaMAS
+#### Using BaHaMAS
 
-[Before starting](https://github.com/AG-Philipsen/BaHaMAS/wiki/Good-to-know-before-starting)
-
-[General overview](https://github.com/AG-Philipsen/BaHaMAS/wiki/General-overview)
-
-[Getting started](https://github.com/AG-Philipsen/BaHaMAS/wiki/Getting-started)
+* [Before starting](/Good-to-know-before-starting)
+* [General overview](/General-overview)
+* [Getting started](/Getting-started)
 
 
+#### Developing BaHaMAS
 
-## Developing BaHaMAS
-
-[Code structure](https://github.com/AG-Philipsen/BaHaMAS/wiki/Code-Structure)
-
-[General guidelines](https://github.com/AG-Philipsen/BaHaMAS/wiki/General-Guidelines)
-
-[Technicalities](https://github.com/AG-Philipsen/BaHaMAS/wiki/Technicalities)
-
-[Bug report](https://github.com/AG-Philipsen/BaHaMAS/wiki/Bug-report)
-
-[Tests](https://github.com/AG-Philipsen/BaHaMAS/wiki/Tests)
-
-
+* [Code structure](/Code-Structure)
+* [General guidelines](/General-Guidelines)
+* [Technicalities](/Technicalities)
+* [Bug report](/Bug-report)
+* [Tests](/Tests)
 
 ## Other
 
-[Authors](https://github.com/AG-Philipsen/BaHaMAS/wiki/Authors)
-
-[Acknowledgements](https://github.com/AG-Philipsen/BaHaMAS/wiki/Acknowledgements)
+* [Authors](/Authors)
+* [Acknowledgements](/Acknowledgements)
