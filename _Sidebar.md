@@ -1,19 +1,19 @@
 #### Using BaHaMAS
 
-* [Before starting](/Good-to-know-before-starting)
-* [General overview](/General-overview)
-* [Getting started](/Getting-started)
+1. [Before starting](/Good-to-know-before-starting)
+1. [General overview](/General-overview)
+1. [Getting started](/Getting-started)
 
 
 #### Developing BaHaMAS
 
-* [Code structure](/Code-Structure)
-* [General guidelines](/General-Guidelines)
-* [Technicalities](/Technicalities)
-* [Bug report](/Bug-report)
-* [Tests](/Tests)
+1. [Code structure](/Code-Structure)
+1. [General guidelines](/General-Guidelines)
+1. [Technicalities](/Technicalities)
+1. [Bug report](/Bug-report)
+1. [Tests](/Tests)
 
-## Other
+#### Other
 
-* [Authors](/Authors)
-* [Acknowledgements](/Acknowledgements)
+1. [Authors](/Authors)
+1. [Acknowledgements](/Acknowledgements)
