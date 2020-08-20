@@ -1,15 +1,7 @@
 
-***
+[[_TOC_]]
 
-1. <a href="#basicIdea">The basic idea</a>
-1. <a href="#pathParameters">The physical parameters in the path</a>
-1. <a href="#betaValues">The beta values</a>
-1. <a href="#thermalisation">The thermalisation procedure</a>
-1. <a href="#disks">The submit- and the run- disks</a>
-
-***
-
-<a name="basicIdea" />
+---
 
 ## The basic idea
 
@@ -17,7 +9,7 @@ Running a simulation in LQCD to produce gauge configurations consists of few, si
 However, because of the high computational cost, it is not enough to just let the simulation start and wait that it is finished.
 A routinely work is rather needed and what has to be repeatedly done can be described using a [flowchart](https://en.wikipedia.org/wiki/Flowchart).
 
-[[images/FlowSimulation.png]]
+![FlowSimulation](images/FlowSimulation.png)
 
 Once let the simulation start, it has to be monitored from time to time, since it can take several months before being finished.
 Usually, its status is checked on a daily basis.
@@ -36,8 +28,6 @@ Here in the following you can find some general design decision, which are impor
 
 <a href="#top">Go to top :arrow_up:</a>
 
-
-<a name="pathParameters" />
 
 ## The physical parameters in the path
 
@@ -58,7 +48,6 @@ A typical path reads something like `/pathToSubmitDisk/nameOfTheProject/NfX/muiX
 The four digits following the mass parameter are intended to be the decimal ones, i.e. `mass4500` means `m = 0.45`.
 The prefix `mass` or `k` has to be used if the `[sS]taggered` or `[wW]ilson` word appears in the `nameOfTheProject`, respectively.
 
-
 We are aware that the restrictions described above are quite limiting, but they are due to the origin of the software.
 So far, `BaHaMAS` has been used to make studies with only degenerate fermions at zero density or in the Roberge-Weiss plane with either Wilson or staggered fermions.
 Therefore, there has never been the need of staying maximally general.
@@ -67,8 +56,6 @@ This will help in the future to make further generalisations.
 
 <a href="#top">Go to top :arrow_up:</a>
 
-
-<a name="betaValues" />
 
 ## The beta values
 
@@ -79,15 +66,13 @@ This is especially convenient because it avoids to always have to specify the va
 <a href="#top">Go to top :arrow_up:</a>
 
 
-<a name="thermalisation" />
-
 ## The thermalisation procedure 
 
 In finite temperature LQCD, it is common to make a scan in temperature, running a set of simulations at different values of beta.
 Since the equilibrium probability distributions of the Markov chains will not be completely different using the same set of physical parameters and varying only beta by a small amount, it is often convenient (in terms of resources) to perform one single thermalisation from a random configuration at a particular beta and then re-thermalise at the other betas using as starting configuration the last one produced in the first thermalisation.
 Later on, the real configuration production can start, using if needed several replica (often referred to as *chains* in the following).
 
-[[images/Thermalisation.png]]
+![Thermalisation](images/Thermalisation.png)
 
 In the picture here above, two often followed pattern were schematically represented.
 Each horizontal bar is a simulation run at some value of beta.
@@ -112,7 +97,6 @@ This part should be discarded when the data are analysed.
 It is up to the user to decide how to behave.
 During the thermalisation phase, `BaHaMAS` needs only to know where to store or find the thermalised configurations in order to be able to start the following run(s). Refer to the description of [the command line options](https://github.com/AG-Philipsen/BaHaMAS/wiki/Getting-Started#commandLine) to get more information about the logic implemented in the software.
 
-
 All the files referring to the same simulation will be produced in a beta folder, which is created using a fixed naming scheme.
 In general, it is named `bX.XXXX_sYYYY_suffix`, where `b` and `s` are the beta and the seed prefixes, respectively, while the `suffix` is either `thermalizeFromHot` or `thermalizeFromConf` or `continueWithNewChain`.
 At the moment, all throughout `BaHaMAS`, the beta and the seed follow some fixed notation.
@@ -125,7 +109,7 @@ At the moment, all throughout `BaHaMAS`, the beta and the seed follow some fixed
 During the job submission or at the end of a simulation in the thermalisation phase, `BaHaMAS` automatically performs some reading or writing operations from or to the thermalised configuration folder.
 This has been sketched in the following picture, about which any further comment should not be necessary.
 
-[[images/BetaFolderScheme.png]]
+![BetaFolderScheme](images/BetaFolderScheme.png)
 
 Thermalised configurations are stored using a fixed naming scheme, too.
 The physical parameters as well as the type of thermalisation are part of the file-name.
@@ -137,8 +121,6 @@ where the number at the end indicates how many trajectories have been done in th
 
 <a href="#top">Go to top :arrow_up:</a>
 
-
-<a name="disks" />
 
 ## The submit- and the run- disks
 
@@ -159,7 +141,8 @@ Arrows indicate backups.
 Observe that the folder with the thermalised configurations can be put anywhere (even neither on the submit-disk nor on the run-disk) and the last configuration of a run is there copied only if the run is a thermalisation.
 The input file of the algorithm is copied from the submit-disk to the run-disk only to have one more copy of it.
 
-[[images/Run-Submit-Disks.png]]  
+![Disks](images/Run-Submit-Disks.png)
+
 Additional folders needed to use some functionality of `BaHaMAS` can be placed anywhere, since it is enough to specify their location in the setup procedure.
 Observe that it is possible, and often very convenient, to specify the ***same*** location for both disks.
 This is not at all a problem and it is actually the way to go whenever, for example, the available space for permanent files is not large enough.
