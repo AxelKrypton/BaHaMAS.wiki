@@ -25,7 +25,7 @@ In principle, all these operations can be carried out when needed just editing, 
 But if one considers that in a typical real project hundreds of simulations are run at the same time and all checked everyday, it should be clear that *working by hand is **deadly** uncomfortable and inefficient!*
 
 `BaHaMAS` offers an automatised implementation of each step described above, together with some useful features to keep under control the full project. 
-Refer to the [Getting Started](https://github.com/AG-Philipsen/BaHaMAS/wiki/Getting-Started) section to discover them!
+Refer to the [Getting Started](/Getting-Started) section to discover them!
 Here in the following you can find some general design decision, which are important to know in order to use the software.
 
 <a href="#top">Go to top :arrow_up:</a>
@@ -62,7 +62,7 @@ This will help in the future to make further generalisations.
 ## The beta values
 
 Once fixed the parameters contained in the path (i.e. when being inside a `[...]/NfX/muiX/massXXXX/ntXX/nsXX` folder), the main remaining one is the value of beta, the lattice coupling.
-`BaHaMAS` uses a [betas file](https://github.com/AG-Philipsen/BaHaMAS/wiki/Getting-Started#betasFile) where the different values of betas at which simulations are run can be specified.
+`BaHaMAS` uses a [betas file](/Getting-Started#betasFile) where the different values of betas at which simulations are run can be specified.
 This is especially convenient because it avoids to always have to specify the values of beta and, moreover, it is possible to easily operate on a subset of the simulations just commenting out some lines in the betas file.
 
 <a href="#top">Go to top :arrow_up:</a>
@@ -96,11 +96,11 @@ Starting new, different chains from the same starting configuration is the only 
 The advantage is that some resources can be saved, but the first part of the history of the new chains will be highly correlated.
 This part should be discarded when the data are analysed.
 
-### The beta folder naming scheme
+## The beta folder naming scheme
 
 `BaHaMAS` is able to deal with both strategies described above.
 It is up to the user to decide how to behave.
-During the thermalisation phase, `BaHaMAS` needs only to know where to store or find the thermalised configurations in order to be able to start the following run(s). Refer to the description of [the command line options](https://github.com/AG-Philipsen/BaHaMAS/wiki/Getting-Started#commandLine) to get more information about the logic implemented in the software.
+During the thermalisation phase, `BaHaMAS` needs only to know where to store or find the thermalised configurations in order to be able to start the following run(s). Refer to the description of [the setup procedure](Getting-Started#setup) to know how to specify such a path.
 
 All the files referring to the same simulation will be produced in a beta folder, which is created using a fixed naming scheme.
 In general, it is named `bX.XXXX_sYYYY_suffix`, where `b` and `s` are the beta and the seed prefixes, respectively, while the `suffix` is either `thermalizeFromHot` or `thermalizeFromConf` or `continueWithNewChain`.
@@ -122,10 +122,10 @@ This has been sketched in the following picture, about which any further comment
 Thermalised configurations are stored using a fixed naming scheme, too.
 The physical parameters as well as the type of thermalisation are part of the file-name.
 Possible examples are
-* `conf.NfX_muiX_massXXXX_ntXX_nsXX_bX.XXXX_sXXXX_fromHot1000` 
-* `conf.NfX_muiX_massXXXX_ntXX_nsXX_bX.XXXX_sXXXX_fromConf4000` 
+* `conf.NfX_muiX_massXXXX_ntXX_nsXX_bX.XXXX_sXXXX_fromHot_trNr1000` 
+* `conf.NfX_muiX_massXXXX_ntXX_nsXX_bX.XXXX_sXXXX_fromConf_trNr5000` 
 
-where the number at the end indicates how many trajectories have been done in the thermalisation.
+where the number at the end is the number of the last produced trajectory.
 
 <a href="#top">Go to top :arrow_up:</a>
 
@@ -139,7 +139,7 @@ The general idea is to store important files on disks for which a backup is done
 Unfortunately, sometimes it happens that the backed up space available on the cluster is not large enough and, then, everything is saved on the scratch disk, relying on own backups to avoid accidental losses of data.
 
 `BaHaMAS` interacts in a natural way with the standard supercomputer structure.
-Providing it in the [setup procedure](https://github.com/AG-Philipsen/BaHaMAS/wiki/Getting-Started#setup) with the location of two disks, which we will call **submit-disk** and **run-disk**, it is possible to store the produced files in these two different places.
+Providing it in the [setup procedure](Getting-Started#setup) with the location of two disks, which we will call **submit-disk** and **run-disk**, it is possible to store the produced files in these two different places.
 More precisely, the user will create the typical folder structure on the submit-disk, where the input, standard output and job-script files will be created and from where jobs will be submitted.
 At the end of each simulation, the important files (e.g. measurements files) will be here copied from the run-disk.
 The submit-disk is also the main disk from which `BaHaMAS` is run.
