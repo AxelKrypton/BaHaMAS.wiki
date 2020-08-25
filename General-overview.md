@@ -10,7 +10,7 @@ However, because of the high computational cost, it is not enough to just let th
 A routinely work is rather needed and what has to be repeatedly done can be described using a [flowchart](https://en.wikipedia.org/wiki/Flowchart).
 
 <div align="center">
-  <img src="images/FlowSimulation.png" width="600" alt="FlowSimulation">
+  <img src="/images/FlowSimulation.png" width="600" alt="FlowSimulation">
 </div>
 &nbsp;
 
@@ -52,8 +52,8 @@ The prefix `mass` or `k` has to be used if the `[sS]taggered` or `[wW]ilson` wor
 
 We are aware that the restrictions described above are quite limiting, but they are due to the origin of the software.
 So far, `BaHaMAS` has been used to make studies with only degenerate fermions at zero density or in the Roberge-Weiss plane with either Wilson or staggered fermions.
-Therefore, there has never been the need of staying maximally general.
-However, all the information above is not hard-coded around in the code, but it is contained in global constant variables defined all together in the same file.
+Therefore, there has never been the need of staying maximally general and actually the above structure turned out to be definitely sufficient in real life.
+In the spirit of possible future work, all the information about the parameters is not hard-coded around in the code, but it is contained in global constant variables defined all together in the same file.
 This will help in the future to make further generalisations.
 
 <a href="#top">Go to top :arrow_up:</a>
@@ -75,7 +75,7 @@ Since the equilibrium probability distributions of the Markov chains will not be
 Later on, the real configuration production can start, using if needed several replica (often referred to as *chains* in the following).
 
 <div align="center">
-  <img src="images/Thermalisation.png" width="600" alt="Thermalisation">
+  <img src="/images/Thermalisation.png" width="600" alt="Thermalisation">
 </div>
 &nbsp;
 
@@ -115,7 +115,7 @@ During the job submission or at the end of a simulation in the thermalisation ph
 This has been sketched in the following picture, about which any further comment should not be necessary.
 
 <div align="center">
-  <img src="images/BetaFolderScheme.png" width="600" alt="BetaFolderScheme">
+  <img src="/images/BetaFolderScheme.png" width="600" alt="BetaFolderScheme">
 </div>
 &nbsp;
 
@@ -150,7 +150,7 @@ Observe that the folder with the thermalised configurations can be put anywhere 
 The input file of the algorithm is copied from the submit-disk to the run-disk only to have one more copy of it.
 
 <div align="center">
-  <img src="images/Run-Submit-Disks.png" width="600" alt="Disks">
+  <img src="/images/Run-Submit-Disks.png" width="600" alt="Disks">
 </div>
 
 
