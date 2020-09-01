@@ -26,6 +26,7 @@ Manual pages are also available as `.md` files [in the repository](https://gitla
 
 
 ## Setting up BaHaMAS
+<sup>To be updated</sup>
 
 Using the `--setup` option it is possible to configure `BaHaMAS`, providing it with all the user information needed to work properly.
 In the setup, you will be asked to fill out a form with a very rudimentary, but functional GUI.
@@ -103,6 +104,7 @@ Using later the `--walltime` option of `BaHaMAS` allows to change such a duratio
 
 
 ## The betas file
+<sup>To be updated</sup>
 
 The betas file shall be used to specify the values of beta at which the simulations have to be run.
 However, it is not just about a list of numbers stored somewhere.
@@ -147,6 +149,7 @@ A typical betas file could look like the following
 where all the fields have been specified but beta `5.434` has been out commented and it will be ignored by `BaHaMAS`.
 
 #### Resuming a simulation
+<sup>To be updated</sup>
 
 Due to several possibilities implemented in `BaHaMAS` about how to specify the measurements to be done while resuming a simulation, the user could be a bit confused about how these alternatives interact and which one has the priority. 
 The logic followed when using `BaHaMAS` to continue a simulation (e.g. with the `-c` or `-C` option) is quite simple.
@@ -174,6 +177,7 @@ The reason behind this special case is that the number of trajectories produced 
 
 
 ## Getting the simulation status
+<sup>To be updated</sup>
 
 From where the beta folders are located, the `--liststatus` option of `BaHaMAS` can be used to obtain an overview of the simulations in that folder.
 At the moment, the betas file is completely ignored and all the betas folder are considered.
@@ -231,6 +235,7 @@ This implies to always obtain the same layout.
 
 
 ## Getting the project overview
+<sup>To be updated</sup>
 
 The `--database` option of `BaHaMAS` was developed to keep under control **all** the simulations run in a project and it is incredibly useful to routinely check the produced data.
 It has to be thought as a kind of different mode in which `BaHaMAS` can be run or even as a different (sub)program and, because of that, the database functionality has a separate helper and separate options.
@@ -242,6 +247,7 @@ Entering the database mode via the `--database` option, it is possible to
 The first two possibilities above come with some optional additional options and it is better to discuss each feature in more detail.
 
 #### Displaying and filtering the database
+<sup>To be updated</sup>
 
 This is the default behaviour of the database, which means that, if `BaHaMAS` is run only with the `--database` option, then the full database is displayed.
 Here, the user has the freedom to customise the layout of the table which is printed to the standard output.
@@ -260,6 +266,7 @@ It could be necessary, to display not the most recently produced database, but a
 To do so, use the **`--file`** option followed by the name of the file containing the database you wish to display.
 
 #### Updating the database
+<sup>To be updated</sup>
 
 To update the database, it is sufficient to use the **`--update`** option.
 By default, `BaHaMAS` will look for all existing directories containing data and it will update the database.
@@ -281,6 +288,7 @@ Such an update time has to be provided in the format `hh:mm:ss` with 24h format 
 If you decide to use one of these two features, it can be useful to run `BaHaMAS` in background in, for example, a screen session, to avoid it to be killed when closing the ssh connection to the cluster.
 
 #### Report and show from the database
+<sup>To be updated</sup>
 
 One of the most useful features of `BaHaMAS` is, without any doubt, the **`--report`** option of the database mode.
 Using it, a report with plenty of information about *all* the simulations contained in the databased is produced.
