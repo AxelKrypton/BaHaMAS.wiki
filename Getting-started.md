@@ -22,7 +22,7 @@ For the sake of clarity, they have been grouped according to common functionalit
 ### Mutually exclusive options
 
 * **`--setup`**<br>
-Use this option to start the `BaHaMAS` [interactive setup](Getting-Started#setup). 
+Use this option to start the `BaHaMAS` [interactive setup](Getting-started#setting-up-bahamas). 
 
 ---
 
@@ -78,7 +78,7 @@ To continue a simulation could mean to restart it from the last available long-t
 By check-point is meant the pair of files composed by a gauge configuration and the state of the pseudo-random number generator used in the simulation.
 Not all software may have the distinction between a long-term (i.e. stored and never overwritten) and a temporary (i.e. overwritten with a given frequency) checkpoint.
 Usually the files of a long-term check-point contain the trajectory number, while those of a temporary one have a suffix like `.save`.
-In order to resume the simulation from a long-term check-point, the `r` entry in the [betas file](Getting-Started#betasFile) has to be used.
+In order to resume the simulation from a long-term check-point, the `r` entry in the [betas file](Getting-Started#the-betas-file) has to be used.
 If this is the case, the content of the beta folder as well as the output file are brought back in time to the desired point (moving the to-be-deleted files into a `Trash_yyyy-mm-dd_hhmmss` folder created in the beta folder).
 Specifying the `--continue` option, for each uncommented beta in the betas file, the input file is modified according to the other provided options and according to the information contained in the betas file.
 Afterwards, the job-script files are created and submitted.
@@ -98,7 +98,7 @@ Using the secondary option **`-l`** or **`--local`** only the information about 
 
 * **`-l`** or **`--liststatus`**<br>
 This option has to be used from the directory where all the beta folders are.
-It produces [a table rich of information](Getting-Started#simulationStatus) about all the available simulations. 
+It produces [a table rich of information](Getting-started#getting-the-simulation-status) about all the available simulations. 
 
 * **`--cleanOutputFiles`**<br>
 The output file(s) for each uncommented beta in the betas file is checked for repeated lines with the same trajectory number.
@@ -112,7 +112,7 @@ If a number is specified, this is used as interval width.
 Only the acceptance for complete intervals is calculated.
 
 * **`-d`** or **`--database`**<br>
-This option gives access to the [database mode](Getting-Started#database), which can be though as a subprogram with plenty of functionality.
+This option gives access to the [database mode](Getting-started#getting-the-project-overview), which can be though as a subprogram with plenty of functionality.
 Run `BaHaMAS` with the option `--helpDatabase` to get an explanation about the various possibilities.
 To work with the database, specify the `--database` option followed by any of the database options.
 Differently said, all options given after `--database` are options for the database subprogram.
@@ -370,7 +370,7 @@ This can become quite annoying and it can be easily done by `BaHaMAS` alone.
 Just use the **`--local`** option in order to filter the database using the parameters contained in the path.
 At the moment, this option requires *all* parameters to be extracted from the path.
 Said differently, it has to be used from the innermost directory (i.e. from where the betas folder are present).  
-The last updated database per day is stored in the `BHMAS_databaseGlobalPath` folder specifying in the [`BaHaMAS` setup](Getting-Started#setup).
+The last updated database per day is stored in the `BHMAS_databaseGlobalPath` folder specifying in the [`BaHaMAS` setup](Getting-started#setting-up-bahamas).
 It could be necessary, to display not the most recently produced database, but a previous one.
 To do so, use the **`--file`** option followed by the name of the file containing the database you wish to display.
 
