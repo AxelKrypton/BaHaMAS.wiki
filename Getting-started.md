@@ -1,15 +1,4 @@
-
-***
-
-1. <a href="#commandLine">The command line options</a>
-1. <a href="#setup">Setting up BaHaMAS</a>
-1. <a href="#betasFile">The betas file</a>
-1. <a href="#simulationStatus">Getting the simulation status</a>
-1. <a href="#database">Getting the project overview</a>
-
-***
-
-<a name="commandLine" />
+[[_TOC_]]
 
 ## The command line options
 
@@ -33,7 +22,7 @@ For the sake of clarity, they have been grouped according to common functionalit
 ### Mutually exclusive options
 
 * **`--setup`**<br>
-Use this option to start the `BaHaMAS` [interactive setup](https://github.com/AG-Philipsen/BaHaMAS/wiki/Getting-Started#setup). 
+Use this option to start the `BaHaMAS` [interactive setup](Getting-Started#setup). 
 
 ---
 
@@ -48,7 +37,7 @@ If some beta values have more chains that demanded, none of them is deleted, tho
 * **`-U`** or **`--uncommentBetas`**<br>
 Use this option to uncomment the specified beta(s) in the betas file (all remaining lines will be commented).
 The betas can be specified either with a seed or without.
-The string specified after the option can either contain the output of the <a href="#liststatusOption">`--liststatus`</a> option, i.e.
+The string specified after the option can either contain the output of the [`--liststatus`](Getting-started#getting-the-simulation-status) option, i.e.
 `X.XXXX_sYYYY_ZZ`, or simply beta values like `X.XXXX`, or a mix of both.
 The suffix `_ZZ` with the type of the chain is optional.
 If pure beta values are specified, then all seeds of the given beta value will be uncommented.
@@ -60,7 +49,7 @@ The opposite option of `--uncommentBetas`.
 ---
 
 * **`-t`** or **`--thermalize`**<br>
-The [thermalisation](https://github.com/AG-Philipsen/BaHaMAS/wiki/Overview#the-thermalisation-procedure) either from a hot (i.e. random) configuration or from an already existing one is done for each uncommented beta in the betas file.
+The [thermalisation](General-overview#the-thermalisation-procedure) either from a hot (i.e. random) configuration or from an already existing one is done for each uncommented beta in the betas file.
 If no thermalised configuration with the same physical parameters (except the beta value) exists in the thermalised configurations folder, then a thermalisation from hot is done.
 Otherwise, the thermalised configuration with the closest beta is used as starting point for the thermalisation.
 A beta folder with suffix `thermalizeFromHot` or `thermalizeFromConf` is created, respectively.
@@ -84,19 +73,16 @@ This option can be used to run a *measurement executable* onto the produced conf
 At the moment, it is really specific and it is thought to be used in combination with the inverter executable of [CL<sup>2</sup>QCD](https://github.com/AG-Philipsen/cl2qcd), but the plan is to make it more general.
 More information will be provided when ready.
 
-<a name="continueOption"/>
-
-
 * **`-c`** or **`--continue`**<br>
 To continue a simulation could mean to restart it from the last available long-term checkpoint, to resume it from a previous one, or to let it continue from the last saved temporary check-point.
 By check-point is meant the pair of files composed by a gauge configuration and the state of the pseudo-random number generator used in the simulation.
 Not all software may have the distinction between a long-term (i.e. stored and never overwritten) and a temporary (i.e. overwritten with a given frequency) checkpoint.
 Usually the files of a long-term check-point contain the trajectory number, while those of a temporary one have a suffix like `.save`.
-In order to resume the simulation from a long-term check-point, the `r` entry in the [betas file](https://github.com/AG-Philipsen/BaHaMAS/wiki/Getting-Started#betasFile) has to be used.
+In order to resume the simulation from a long-term check-point, the `r` entry in the [betas file](Getting-Started#betasFile) has to be used.
 If this is the case, the content of the beta folder as well as the output file are brought back in time to the desired point (moving the to-be-deleted files into a `Trash_yyyy-mm-dd_hhmmss` folder created in the beta folder).
 Specifying the `--continue` option, for each uncommented beta in the betas file, the input file is modified according to the other provided options and according to the information contained in the betas file.
 Afterwards, the job-script files are created and submitted.
-Observe that a numeric value could be passed to the option, in order to resume all the simulations until such a trajectory number, but this behaviour could conflict [with other provided information](https://github.com\/AG-Philipsen/BaHaMAS/wiki/Getting-Started#resuming-a-simulation).
+Observe that a numeric value could be passed to the option, in order to resume all the simulations until such a trajectory number, but this behaviour could conflict [with other provided information](Getting-Started#resuming-a-simulation).
 
 * **`-C`** or **`--continueThermalization`**<br>
 This option works exactly in the same way as the `--continue` one, but it has to be used on simulations in the thermalisation phase.
@@ -110,12 +96,9 @@ A different user on the cluster can be specified using the secondary option **`-
 To obtain an overview about all the queued jobs of the (specified) partition, use the secondary option **`-a`** or **`--all`**.
 Using the secondary option **`-l`** or **`--local`** only the information about jobs submitted from the present position (or from a sub-folder of it) is displayed.
 
-<a name="liststatusOption" />
-
-
 * **`-l`** or **`--liststatus`**<br>
 This option has to be used from the directory where all the beta folders are.
-It produces [a table rich of information](https://github.com/AG-Philipsen/BaHaMAS/wiki/Getting-Started#simulationStatus) about all the available simulations. 
+It produces [a table rich of information](Getting-Started#simulationStatus) about all the available simulations. 
 
 * **`--cleanOutputFiles`**<br>
 The output file(s) for each uncommented beta in the betas file is checked for repeated lines with the same trajectory number.
@@ -129,7 +112,7 @@ If a number is specified, this is used as interval width.
 Only the acceptance for complete intervals is calculated.
 
 * **`-d`** or **`--database`**<br>
-This option gives access to the [database mode](https://github.com/AG-Philipsen/BaHaMAS/wiki/Getting-Started#database), which can be though as a subprogram with plenty of functionality.
+This option gives access to the [database mode](Getting-Started#database), which can be though as a subprogram with plenty of functionality.
 Run `BaHaMAS` with the option `--helpDatabase` to get an explanation about the various possibilities.
 To work with the database, specify the `--database` option followed by any of the database options.
 Differently said, all options given after `--database` are options for the database subprogram.
@@ -156,8 +139,6 @@ For example, `-dh` is equivalent to `--helpDatabase`, because it asks the helper
 
 <a href="#top">Go to top :arrow_up:</a>
 
-
-<a name="setup" />
 
 ## Setting up BaHaMAS
 
@@ -219,7 +200,7 @@ In particular:
     `runDiskGlobalPath/projectSubpath/parametersPath`
 
 
-  where `parametersPath` is [the parameters folder structure](https://github.com/AG-Philipsen/BaHaMAS/wiki/Overview#the-physical-parameters-in-the-path) `NfX/muiX/massXXXX/ntX/nsXX`.
+  where `parametersPath` is [the parameters folder structure](General-overview#the-physical-parameters-in-the-path) `NfX/muiX/massXXXX/ntX/nsXX`.
 
 * Inserting the value of a field in the setup procedure, the content of a **previous** field can be used with the `${...}` syntax, where `...` has to be substituted with the label of the field.
 For example, supposing we want to use the same disk to submit and run simulations, we can write `${BHMAS_submitDiskGlobalPath}` in the `BHMAS_runDiskGlobalPath` field, but **not the vice versa**!
@@ -228,15 +209,13 @@ This means that the user will have to type a bit more, paying attention when wri
 The reason behind not using a more advanced GUI is that often `BaHaMAS` is used on clusters and it is in general not guaranteed to have there very sophisticated programs and, actually, the more basic tools are used the better.
 Already, to somehow face this problem, we implemented the `--setup` option using two different tools ([`dialog`](https://linux.die.net/man/1/dialog) and [`whiptail`](https://linux.die.net/man/1/whiptail)).
 It could still happen that none of them is installed and you will be notified about that in case.
-Then, either install one of them or follow the documentation for developer in order to [manually set up `BaHaMAS`](https://github.com/AG-Philipsen/BaHaMAS/wiki/Technicalities) (a very very basic bash knowledge is needed to complete this manual procedure, it should not be a big deal).
+Then, either install one of them or follow the documentation for developer in order to [manually set up `BaHaMAS`](Technicalities) (a very very basic bash knowledge is needed to complete this manual procedure, it should not be a big deal).
 * Some of the fields in the setup refer to default values which will be used if the correspondent command line option is not specified to overwrite them.
 For example, setting `BHMAS_walltime` to `7-00:00:00` will attribute 7 days as default duration of every submitted job.
 Using later the `--walltime` option of `BaHaMAS` allows to change such a duration.
 
 <a href="#top">Go to top :arrow_up:</a>
 
-
-<a name="betasFile" />
 
 ## The betas file
 
@@ -256,9 +235,9 @@ Using it in a smart way allows to handle simulations in a very convenient and co
 |        | `[0-9][.][0-9]{4}`  | The beta value has to be given in first position without any prefix. Exactly **4** decimal digits must be specified. |
 |  `s`   | `[0-9]{4}` | The **4** digits seed is needed for the pseudo random number generator in the simulation as well as for some folder and file nomenclature. It is then **mandatory**, unless the (deprecated) option `--doNotUseMultipleChains` is given. |
 |  `i`   | `[0-9]+(-[0-9]+)*` | Using this field, it is possible to specify the number of integration steps that have to be done on each timescale in the Molecular Dynamics part of the simulation. Specify the number of steps separated by a `-` **without spaces**. In this way also the number of time scales to be used will be specified. This field is **mandatory**. |
-|  `r`   | `([0-9]+\|last)` | **Optionally**, a resume directive can be given, which will be used only in combination with a continue option (e.g. `-c` or `-C`). There are two possibilities. Using the string `rlast`, the simulation will be resumed from the last available long-term check-point. Specifying instead an integer number after the prefix `r`, the simulation will be brought back in history and it will be resumed from an older long-term checkpoint. More information can be found in <a href="#continueOption">the description of the `--continue` option</a>. |
-|  `g`   | `[1-9][0-9]*` | The `g` prefix stands for *goal*. It refers to the statistics that should be accumulated for a simulation. `BaHaMAS` uses this information to determine the number of trajectories to be put in the input file of the simulation. In turn, to do so, the number of the last produced trajectory is read out of the output file and this requires some care from the user. In fact, if an output file is not present (e.g. when starting a simulation), the number specified after the `g` prefix stands for the number of trajectories that have to be produced. If, instead, a simulation is resumed or continued, the goal number refers to the number of the last trajectory that has to be produced. This subtle difference plays a role because a simulation does not always start from trajectory number 0. [Few examples](https://github.com\/AG-Philipsen/BaHaMAS/wiki/Getting-Started#resuming-a-simulation) will clarify the point further. Clearly, it is an **optional** field. |
-|  `t`   | `[0-9]+([.][0-9]*)?` | This entry may be **optionally** used to specify an average time needed by the production software to finish one trajectory. If provided, `BaHaMAS` will automatically calculate the wall time to be put in the job-script file. Note that you do not need to put this entry on each line. If provided at least for one line in the betas file, `BaHaMAS` will assume, as time per trajectory for the betas without the `t` field, the specified time for the closest beta. If different times for different seeds are provided for the closest beta, the highest is used. **Attention:** Specifying a wall time in [the setup procedure](https://github.com/AG-Philipsen/BaHaMAS/wiki/Getting-Started#setting-up-bahamas) or providing a wall time from command line option will make `BaHaMAS` ignore any `t` field provided in the betas file. |
+|  `r`   | `([0-9]+\|last)` | **Optionally**, a resume directive can be given, which will be used only in combination with a continue option (e.g. `-c` or `-C`). There are two possibilities. Using the string `rlast`, the simulation will be resumed from the last available long-term check-point. Specifying instead an integer number after the prefix `r`, the simulation will be brought back in history and it will be resumed from an older long-term checkpoint. More information can be found in the description of the `--continue` option. |
+|  `g`   | `[1-9][0-9]*` | The `g` prefix stands for *goal*. It refers to the statistics that should be accumulated for a simulation. `BaHaMAS` uses this information to determine the number of trajectories to be put in the input file of the simulation. In turn, to do so, the number of the last produced trajectory is read out of the output file and this requires some care from the user. In fact, if an output file is not present (e.g. when starting a simulation), the number specified after the `g` prefix stands for the number of trajectories that have to be produced. If, instead, a simulation is resumed or continued, the goal number refers to the number of the last trajectory that has to be produced. This subtle difference plays a role because a simulation does not always start from trajectory number 0. [Few examples](Getting-Started#resuming-a-simulation) will clarify the point further. Clearly, it is an **optional** field. |
+|  `t`   | `[0-9]+([.][0-9]*)?` | This entry may be **optionally** used to specify an average time needed by the production software to finish one trajectory. If provided, `BaHaMAS` will automatically calculate the wall time to be put in the job-script file. Note that you do not need to put this entry on each line. If provided at least for one line in the betas file, `BaHaMAS` will assume, as time per trajectory for the betas without the `t` field, the specified time for the closest beta. If different times for different seeds are provided for the closest beta, the highest is used. **Attention:** Specifying a wall time in [the setup procedure](Getting-Started#setting-up-bahamas) or providing a wall time from command line option will make `BaHaMAS` ignore any `t` field provided in the betas file. |
 
 
 Many restriction imposed in the regular expressions above are due to the origin of `BaHaMAS` and they could change in future.
@@ -308,8 +287,6 @@ The reason behind this special case is that the number of trajectories produced 
 
 <a href="#top">Go to top :arrow_up:</a>
 
-
-<a name="simulationStatus" />
 
 ## Getting the simulation status
 
@@ -368,8 +345,6 @@ This implies to always obtain the same layout.
 <a href="#top">Go to top :arrow_up:</a>
 
 
-<a name="database" />
-
 ## Getting the project overview
 
 The `--database` option of `BaHaMAS` was developed to keep under control **all** the simulations run in a project and it is incredibly useful to routinely check the produced data.
@@ -395,7 +370,7 @@ This can become quite annoying and it can be easily done by `BaHaMAS` alone.
 Just use the **`--local`** option in order to filter the database using the parameters contained in the path.
 At the moment, this option requires *all* parameters to be extracted from the path.
 Said differently, it has to be used from the innermost directory (i.e. from where the betas folder are present).  
-The last updated database per day is stored in the `BHMAS_databaseGlobalPath` folder specifying in the [`BaHaMAS` setup](https://github.com/AG-Philipsen/BaHaMAS/wiki/Getting-Started#setup).
+The last updated database per day is stored in the `BHMAS_databaseGlobalPath` folder specifying in the [`BaHaMAS` setup](Getting-Started#setup).
 It could be necessary, to display not the most recently produced database, but a previous one.
 To do so, use the **`--file`** option followed by the name of the file containing the database you wish to display.
 
