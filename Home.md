@@ -2,9 +2,9 @@
 
 &nbsp;
 
-### Documentation for BaHaMAS v0.2 (in preparation)
+### Documentation for BaHaMAS v0.3.1 (in preparation)
 
-*Section marked with a `*` in the sidebar are still referring to the previous version!*
+*Section marked with a `*` in the sidebar are still referring to some previous version!*
 
 &nbsp;
 
