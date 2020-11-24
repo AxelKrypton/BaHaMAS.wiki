@@ -34,6 +34,7 @@ In the setup, you will be asked to fill out a form with a very rudimentary, but 
 Nevertheless, if you plan to use only some features (e.g. you would like just to monitor your simulations), then you will not need to fill out the form completely.
 Consider that you can *at any time* run again `BaHaMAS` with the `--setup` option, in order to modify or add some information.
 Moreover, if you did not fill out a needed field, you will be notified when running the software.
+This means that you can get interactively get feedback from BaHaMAS itself.
 
 At the beginning of the setup, you are asked if you would like to activate coloured output.
 Since some functionality is based on colours, we highly recommend to enable this feature.
