@@ -44,45 +44,45 @@ We are aware that using the 256 colours scheme may be a limitation for some user
 We do not exclude to provide a reduced coloured output support in the future.
 
 As already mentioned, the main part of the setup consists in filling out a form.
-Here in the following table you can find some additional information about the meaning of each field as well as an example of a possible value.
+Here in the following table you can find an example of a possible value of each field and you can hover on the field label to let a description appear.
 
-| Name of the field                       | Example                                         | Description |
-| :---------------:                       | :-----:                                         | ----------- |
-| `BHMAS_lqcdSoftware`                    | `CL2QCD`                                        | The name of the software to be used |
-| `BHMAS_userEmail`                       | `john@doe.com`                                  | Email for communications about jobs (e.g. failures). |
-| `BHMAS_submitDiskGlobalPath`            | `/project/disk/user`                            | Disk from which the jobs are submitted. |
-| `BHMAS_runDiskGlobalPath`               | `/scratch/disk/user`                            | Disk from which the jobs are run. |
-| `BHMAS_GPUsPerNode`                     | `4`                                             | Number of GPUs per node. |
-| `BHMAS_jobScriptFolderName`             | `JobScripts`                                    | Name of the folder where the job scripts are collected. |
-| `BHMAS_excludeNodesGlobalPath`          | `remote:/home/user/excluded_nodes.txt`          | Local or remote file with the directive to exclude nodes. |
-| `BHMAS_projectSubpath`                  | `WilsonProject`                                 | Path to the folder containing the first parameter folder. |
-| `BHMAS_productionExecutableGlobalPath`  | `/project/disk/user/cl2qcd/build/hmc_v1.0`      | Compiled production executable (e.g. for CL2QCD) to be run in jobs. |
-| `BHMAS_productionCodebaseGlobalPath`    | `/project/disk/user/openQCD-FASTSUM`            | Path to the codebase to be compiled (e.g. for openQCD-FASTSUM). |
-| `BHMAS_productionMakefileTarget`        | `qcd1`                                          | Target in the `Makefile` to be used to compile codebase |
-| `BHMAS_compiler`                        | `$(which mpicc)`                                | Compiler to be used to compile the codebase. |
-| `BHMAS_compilerFlags`                   | `-std=c99 -O2 -DAVX -DFMA3 -Werror -Wall`       | Compiler options to be used. |
-| `BHMAS_folderWithMPIHeaderGlobalPath`   | `${BHMAS_compiler/%bin\/mpicc/include}`         | Path to the folder containing the MPI header file. |
-| `BHMAS_inputFilename`                   | `qcd.input`                                     | Name of the input file. |
-| `BHMAS_outputFilename`                  | `rhmc_output`                                   | Name of the output file (e.g. with measurements). |
-| `BHMAS_useRationalApproxFiles`          | `TRUE`                                          | Whether to read the approximation coefficients from file. |
-| `BHMAS_rationalApproxGlobalPath`        | `${BHMAS_submitDiskGlobalPath}/RationalApprox/` | Folder containing the rational approximation files. |
-| `BHMAS_approxHeatbathFilenameSuffix`    | `Approx_Heatbath`                               | Rational approx. to draw the  pseudofermion fields. |
-| `BHMAS_approxMDFilenameSuffix`          | `Approx_MD`                                     | Rational approx. for the molecular dynamics. |
-| `BHMAS_approxMetropolisFilenameSuffix`  | `Approx_Metropolis`                             | Rational approx. for the Metropolis test. |
-| `BHMAS_databaseFilename`                | `OverviewDatabase`                              | Name of the file containing the database. |
-| `BHMAS_databaseGlobalPath`              | `${BHMAS_submitDiskGlobalPath}/SimDatabase`     | Folder where the the database files are stored. |
-| `BHMAS_measurementExecutableGlobalPath` | `/project/disk/user/cl2qcd/build/inverter_v1.0` | Executable to act on produced configuration. |
-| `BHMAS_thermConfsGlobalPath`            | `${BHMAS_runDiskGlobalPath}/ThermalizedConfs`   | Folder where thermalised configurations are stored. |
-| `BHMAS_maximumWalltime`                 | `21-00:00:00`                                   | Maximum scheduler wall time, `days-hours:min:sec`. |
-| `BHMAS_coresPerNode`                    | `40`                                            | Number of cores per node to be used in a CPU job. |
-| `BHMAS_measurePbp`                      | `FALSE`                                         | Whether to measure the chiral condensate or not (if deactivatable in the LQCD software). |
-| `BHMAS_jobScriptPrefix`                 | `job.hmc.openQCD`                               | Prefix of the job-script file name. |
-| `BHMAS_jobRunCommand`                   | `srun`                                          | Command to be used to run the executable in the job script file. |
-| `BHMAS_walltime`                        | `1-00:00:00`                                    | Wall time to be used for simulations, `days-hours:min:sec`. |
-| `BHMAS_clusterPartition`                | `gpu_partition`                                 | Default partition to be used. |
-| `BHMAS_clusterNode`                     | `jwc00n[001-300]`                               | Default node or node list to be used.|
-| `BHMAS_clusterConstraint`               | `hawaii`                                        | Default hardware constraint to be used.|
-| `BHMAS_clusterGenericResource`          | `gpu:4`                                         | Default cluster resource selection. |
+| Name of the field (hover for description) | Example |
+| :---------------: | :-----: |
+| <span title="The name of the software to be used">                                              `BHMAS_lqcdSoftware`                    </span> | `CL2QCD`                                        |
+| <span title="Email for communications about jobs (e.g. failures)">                              `BHMAS_userEmail`                       </span> | `john@doe.com`                                  |
+| <span title="Disk from which the jobs are submitted">                                           `BHMAS_submitDiskGlobalPath`            </span> | `/project/disk/user`                            |
+| <span title="Disk from which the jobs are run">                                                 `BHMAS_runDiskGlobalPath`               </span> | `/scratch/disk/user`                            |
+| <span title="Number of GPUs per node">                                                          `BHMAS_GPUsPerNode`                     </span> | `4`                                             |
+| <span title="Name of the folder where the job scripts are collected">                           `BHMAS_jobScriptFolderName`             </span> | `JobScripts`                                    |
+| <span title="Local or remote file with the directive to exclude nodes">                         `BHMAS_excludeNodesGlobalPath`          </span> | `remote:/home/user/excluded_nodes.txt`          |
+| <span title="Path to the folder containing the first parameter folder">                         `BHMAS_projectSubpath`                  </span> | `WilsonProject`                                 |
+| <span title="Compiled production executable (e.g. for CL2QCD) to be run in jobs">               `BHMAS_productionExecutableGlobalPath`  </span> | `/project/disk/user/cl2qcd/build/hmc_v1.0`      |
+| <span title="Path to the codebase to be compiled (e.g. for openQCD-FASTSUM)">                   `BHMAS_productionCodebaseGlobalPath`    </span> | `/project/disk/user/openQCD-FASTSUM`            |
+| <span title="Target in the 'Makefile' to be used to compile codebase">                          `BHMAS_productionMakefileTarget`        </span> | `qcd1`                                          |
+| <span title="Compiler to be used to compile the codebase">                                      `BHMAS_compiler`                        </span> | `$(which mpicc)`                                |
+| <span title="Compiler options to be used">                                                      `BHMAS_compilerFlags`                   </span> | `-std=c99 -O2 -DAVX -DFMA3 -Werror -Wall`       |
+| <span title="Path to the folder containing the MPI header file">                                `BHMAS_folderWithMPIHeaderGlobalPath`   </span> | `${BHMAS_compiler/%bin\/mpicc/include}`         |
+| <span title="Name of the input file">                                                           `BHMAS_inputFilename`                   </span> | `qcd.input`                                     |
+| <span title="Name of the output file (e.g. with measurements)">                                 `BHMAS_outputFilename`                  </span> | `rhmc_output`                                   |
+| <span title="Whether to read the approximation coefficients from file">                         `BHMAS_useRationalApproxFiles`          </span> | `TRUE`                                          |
+| <span title="Folder containing the rational approximation files">                               `BHMAS_rationalApproxGlobalPath`        </span> | `${BHMAS_submitDiskGlobalPath}/RationalApprox/` |
+| <span title="Rational approx. to draw the  pseudofermion fields">                               `BHMAS_approxHeatbathFilenameSuffix`    </span> | `Approx_Heatbath`                               |
+| <span title="Rational approx. for the molecular dynamics">                                      `BHMAS_approxMDFilenameSuffix`          </span> | `Approx_MD`                                     |
+| <span title="Rational approx. for the Metropolis test">                                         `BHMAS_approxMetropolisFilenameSuffix`  </span> | `Approx_Metropolis`                             |
+| <span title="Name of the file containing the database">                                         `BHMAS_databaseFilename`                </span> | `OverviewDatabase`                              |
+| <span title="Folder where the the database files are stored">                                   `BHMAS_databaseGlobalPath`              </span> | `${BHMAS_submitDiskGlobalPath}/SimDatabase`     |
+| <span title="Executable to act on produced configuration">                                      `BHMAS_measurementExecutableGlobalPath` </span> | `/project/disk/user/cl2qcd/build/inverter_v1.0` |
+| <span title="Folder where thermalised configurations are stored">                               `BHMAS_thermConfsGlobalPath`            </span> | `${BHMAS_runDiskGlobalPath}/ThermalizedConfs`   |
+| <span title="Maximum scheduler wall time, 'days-hours:min:sec'">                                `BHMAS_maximumWalltime`                 </span> | `21-00:00:00`                                   |
+| <span title="Number of cores per node to be used in a CPU job">                                 `BHMAS_coresPerNode`                    </span> | `40`                                            |
+| <span title="Whether to measure the chiral condensate (if deactivatable in the LQCD software)"> `BHMAS_measurePbp`                      </span> | `FALSE`                                         |
+| <span title="Prefix of the job-script file name">                                               `BHMAS_jobScriptPrefix`                 </span> | `job.hmc.openQCD`                               |
+| <span title="Command to be used to run the executable in the job script file">                  `BHMAS_jobRunCommand`                   </span> | `srun`                                          |
+| <span title="Wall time to be used for simulations, 'days-hours:min:sec'">                       `BHMAS_walltime`                        </span> | `1-00:00:00`                                    |
+| <span title="Default partition to be used">                                                     `BHMAS_clusterPartition`                </span> | `gpu_partition`                                 |
+| <span title="Default node or node list to be used">                                             `BHMAS_clusterNode`                     </span> | `jwc00n[001-300]`                               |
+| <span title="Default hardware constraint to be used">                                           `BHMAS_clusterConstraint`               </span> | `hawaii`                                        |
+| <span title="Default cluster resource selection">                                               `BHMAS_clusterGenericResource`          </span> | `gpu:4`                                         |
 
 Few remarks are probably helpful.
 
