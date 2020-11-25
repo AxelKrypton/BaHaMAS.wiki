@@ -46,6 +46,8 @@ We do not exclude to provide a reduced coloured output support in the future.
 As already mentioned, the main part of the setup consists in filling out a form.
 Here in the following table you can find an example of a possible value of each field and you can hover on the field label to let a description appear.
 
+<div align="center">
+
 | Name of the field (hover for description) | Example |
 | :---------------: | :-----: |
 | <span title="The name of the software to be used">                                              `BHMAS_lqcdSoftware`                    </span> | `CL2QCD`                                        |
@@ -83,6 +85,8 @@ Here in the following table you can find an example of a possible value of each 
 | <span title="Default node or node list to be used">                                             `BHMAS_clusterNode`                     </span> | `jwc00n[001-300]`                               |
 | <span title="Default hardware constraint to be used">                                           `BHMAS_clusterConstraint`               </span> | `hawaii`                                        |
 | <span title="Default cluster resource selection">                                               `BHMAS_clusterGenericResource`          </span> | `gpu:4`                                         |
+
+</div>
 
 Few remarks are probably helpful.
 
