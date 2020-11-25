@@ -1,3 +1,5 @@
+:house: &nbsp; [Go to Home](home)
+
 #### Using BaHaMAS
 
 1. [Before starting](/Good-to-know-before-starting)
