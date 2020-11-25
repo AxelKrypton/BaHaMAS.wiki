@@ -2,7 +2,7 @@
 
 1. [Before starting](/Good-to-know-before-starting)
 1. [General overview](/General-overview)
-1. [*Getting started](/Getting-started)
+1. [Getting started](/Getting-started)
 
 
 #### Developing BaHaMAS
