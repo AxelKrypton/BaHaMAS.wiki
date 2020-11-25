@@ -133,7 +133,7 @@ The betas file can be thought as a local configuration file for a set of simulat
 Using it in a smart way allows to handle simulations in a very convenient and comfortable way.
 `BaHaMAS` is quite strict parsing the betas file and each field has to respect a precise format, which is worth summarising here in the following, together with a short description.
 
-| Prefix | Extended Reg. Expr. | Description |
+| Prefix | [Extended Regex](https://en.wikipedia.org/wiki/Regular_expression#Syntax) | Description |
 | :----: | :-----------------: | ----------- |
 |        | `[0-9][.][0-9]{4}`  | The beta value has to be given in first position without any prefix. One digit before comma and exactly **4** decimal digits must be specified. |
 |  `s`   | `[0-9]{4}` | The **4** digits seed is needed for the pseudo random number generator in the simulation as well as for some folder and file nomenclature. It is then **mandatory**, unless the (deprecated) option `--doNotUseMultipleChains` is given. |
