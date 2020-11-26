@@ -17,5 +17,5 @@
 
 #### Other
 
-1. [*Authors](/Authors)
-1. [*Acknowledgements](/Acknowledgements)
+1. [Authors](/Authors)
+1. [Acknowledgements](/Acknowledgements)
