@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 ### Before starting
 
 If you plan to become a new developer of `BaHaMAS`, be sure to invest some time before start changing the code. In particular, go through the following preparation list, which will give you some discipline to better act on the code at a later stage.
