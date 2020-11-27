@@ -11,7 +11,7 @@
 
 1. [Code structure](/Code-Structure)
 1. [Programming guidelines](/Programming-Guidelines)
-1. [*Tests](/Tests)
+1. [Software tests](/Software-Tests)
 1. [Bug report](/Bug-report)
 
 #### Other
