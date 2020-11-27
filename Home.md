@@ -1,13 +1,6 @@
 <div align=center>
 
-&nbsp;
-
-### Documentation for BaHaMAS v0.3.1 (in preparation)
-
-*Section marked with a `*` in the sidebar are still referring to some previous version!*
-
-&nbsp;
-
+# Documentation for BaHaMAS v0.3.1
 <img src="images/DocumentationCover.png"  width="66%">
 
 </div>
