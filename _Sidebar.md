@@ -13,6 +13,7 @@
 1. [Programming guidelines](/Programming-Guidelines)
 1. [Software tests](/Software-Tests)
 1. [Bug report](/Bug-report)
+1. [Update the Wiki](/Update-the-Wiki)
 
 #### Other
 
