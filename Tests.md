@@ -1,0 +1,13 @@
+### Functional "tests" only &nbsp; :cry:
+
+Software testing should be a natural part of software development and there is nowadays a great literature about it. In principle, a whole series of different type of tests should exist for a given software and the range from the low-level unit tests to the high-level system and acceptance tests. Often, unfortunately, in a scientific environment, the code is not the product, but simply a tool to get to the product (e.g. new physics results). This make people save time to the detriment of tests. This was exactly the experience when `BaHaMAS` was born. However, it has become soon clear that no serious refactoring and restructuring could have taken place without a set of good-enough tests. Authors decided here in favour of functional tests, i.e. tests that run `BaHaMAS` as a black box in all its possible execution modes. In bash it has not been hard to implement them and, although they are way far from being enough, they can at least run the code and check that no error occurs. Of course, **the fact that they pass does not guarantee at all that the code is doing what it is supposed to do.** In this sense, they are not tests at all, but experience has shown that they still help in catching many problems. At the moment this is what we have and this is the bare minimum to have.
+
+The developers have then the full responsibility about correctness of what they write. This is way too bad or even irresponsible, but it is so at the moment. To avoid making the situation even worse, it is important to keep at least functional tests up-to-date. Please, stick then to the following guidelines.
+
+* Before pushing modifications and possibly before closing features run all the tests to check that none fails.
+* If you add new command line options or change existing ones, you need to add or adapt the corresponding tests.
+* When you write new code or change some, try to constantly run your code. You can e.g. run the tests with the `-l` option and then check what happened in the folders created in the **`Tests`** directory.
+
+### Unit tests :arrow_forward: not yet! &nbsp; :disappointed:
+
+There has been a long standing plan to add unit tests using [shUnit2](https://github.com/kward/shunit2), but no time has so far being invested in this direction. By now it would be a huge effort and the situation will hardly get better. If you feel like starting this epic battle, feel free to. It has still to be decided how to proceed and you are free to device a good strategy. If you do so, open corresponding issues and update this section. One starting point should be to clarify what to consider a unit and how to mock, when needed.
