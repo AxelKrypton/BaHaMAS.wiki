@@ -1,6 +1,6 @@
 <div align=center>
 
-# Documentation for BaHaMAS v0.3.1
+# Documentation for BaHaMAS v0.4.0
 <img src="images/DocumentationCover.png"  width="66%">
 
 </div>
