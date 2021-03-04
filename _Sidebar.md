@@ -17,5 +17,6 @@
 
 #### Other
 
+1. [How to cite BaHaMAS](/How-To-Cite-BaHaMAS)
 1. [Authors](/Authors)
 1. [Acknowledgements](/Acknowledgements)
