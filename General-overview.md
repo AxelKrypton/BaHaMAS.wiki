@@ -41,7 +41,7 @@ In particular, **5 parameters** must be **contained in the path** and their valu
 | Position | Parameter | Prefix | [Extended Reg. Ex.](https://en.wikipedia.org/wiki/Regular_expression#POSIX_basic_and_extended) |
 | :------: | :-------: | :----: | :------: | 
 |     0    | Number of flavours      | `Nf`   | `[0-9]([.][0-9])?` |
-|     1    | Purely imaginary &mu;   | `mui`  | `(0\|PiT)`         |
+|     1    | Purely imaginary &mu;   | `mui`  | `(0\|PiT|[0-9]{4}PiT)`         |
 |     2    | Bare quark mass         | `mass` or `k` | `[0-9]{4}`  |
 |     3    | Temporal lattice extent | `nt`   | `[0-9]{1,2}`       |
 |     4    | Spatial lattice extent  | `ns`   | `[0-9]{1,2}`       |
@@ -51,7 +51,7 @@ The four digits following the mass parameter are intended to be the decimal ones
 The prefix `mass` or `k` has to be used if the `[sS]taggered` or `[wW]ilson` word appears in the `nameOfTheProject`, respectively.
 
 We are aware that the restrictions described above are quite limiting, but they are due to the origin of the software.
-So far, `BaHaMAS` has been used to make studies with only degenerate fermions at zero density or in the Roberge-Weiss plane with either Wilson or staggered fermions.
+So far, `BaHaMAS` has been used to make studies with only degenerate fermions at zero density or in the Roberge-Weiss plane, but also continuous mui values, with either Wilson or staggered fermions.
 Therefore, there has never been the need of staying maximally general and actually the above structure turned out to be definitely sufficient in real life.
 In the spirit of possible future work, all the information about the parameters is not hard-coded around in the code, but it is contained in global constant variables defined all together in the same file.
 This will help in the future to make further generalisations.
