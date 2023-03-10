@@ -2,7 +2,7 @@
 
 Updating the Wiki might sound like a very natural task: You either open a file and change it or work directly in the browser. Despite this is exactly the correct way to go, it is not hard to realize that, on one hand, the developer would like to keep the Wiki up-to-date on the way from one `BaHaMAS` version to the other but, on the other, it would be nice for the user using a stable version of `BaHaMAS` to have a Wiki _in-sync_ with its software.
 
-We did not come up with a completely satisfactory pattern, but at least we devised a way to have different Wiki versions in the Wiki history and, in principle, be able to go back to previous to the last one. The main advantage is that it is possible to create the Wiki for the next release without changing that visualized in the browser. Here the core idea, which is after all a simplified version of the gtflow branching model.
+We did not come up with a completely satisfactory pattern, but at least we devised a way to have different Wiki versions in the Wiki history and, in principle, be able to go back to previous to the last one. The main advantage is that it is possible to create the Wiki for the next release without changing that visualized in the browser. Here the core idea, which is after all a simplified version of the gitflow branching model.
 
 * In the Wiki repository there are two branches: A `master` one and a `next-release` one.
 * Only finished versions of the Wiki are merged into the `master` branch and pushed after a `Wiki-X.Y.Z` tag has been created.
