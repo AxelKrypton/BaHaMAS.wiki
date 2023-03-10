@@ -81,6 +81,7 @@ Here in the following table you can find an example of a possible value of each 
 | <span title="Prefix of the job-script file name">                                               `BHMAS_jobScriptPrefix`                 </span> | `job.hmc.openQCD`                               |
 | <span title="Command to be used to run the executable in the job script file">                  `BHMAS_jobRunCommand`                   </span> | `srun`                                          |
 | <span title="Wall time to be used for simulations, 'days-hours:min:sec'">                       `BHMAS_walltime`                        </span> | `1-00:00:00`                                    |
+| <span title="Container command used to run the executables">                                    `BHMAS_jobContainerCommand`             </span> | `singularity exec /path/to/container.sif`       |
 | <span title="Default partition to be used">                                                     `BHMAS_clusterPartition`                </span> | `gpu_partition`                                 |
 | <span title="Default node or node list to be used">                                             `BHMAS_clusterNode`                     </span> | `jwc00n[001-300]`                               |
 | <span title="Default hardware constraint to be used">                                           `BHMAS_clusterConstraint`               </span> | `hawaii`                                        |
