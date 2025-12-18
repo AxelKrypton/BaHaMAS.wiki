@@ -12,4 +12,5 @@ Please, note that the e-mail address of past developers might not be active any 
 
 |        Name             |                E-mail                |
 |       :----:            |                :----:                |
+| Reinhold Kaiser         |  <kaiser@itp.uni-frankfurt.de>       |
 | Dr. Christopher Czaban  |  <czaban@th.physik.uni-frankfurt.de> |
