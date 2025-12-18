@@ -13,7 +13,7 @@ Since BibTeX is the most used format in the Lattice QCD community, we decided to
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4572833.svg)](https://doi.org/10.5281/zenodo.4572833)
 ```TeX
 @software{BaHaMAS,
-  author       = {Sciarra, Alessandro et al.},
+  author       = {Sciarra, Alessandro and others},
   title        = {BaHaMAS},
   subtitle     = {Bash Handler to Monitor and Administrate Simulations},
   publisher    = {Zenodo},
@@ -23,6 +23,20 @@ Since BibTeX is the most used format in the Lattice QCD community, we decided to
 ```
 
 #### Specific version citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17980772.svg)](https://doi.org/10.5281/zenodo.17980772)
+```TeX
+@software{BaHaMAS_0.5.0,
+  author       = {Sciarra, Alessandro and others},
+  title        = {BaHaMAS},
+  month        = dec,
+  year         = 2025,
+  publisher    = {Zenodo},
+  version      = {BaHaMAS-0.5.0},
+  doi          = {10.5281/zenodo.17980772},
+  url          = {https://doi.org/10.5281/zenodo.17980772}
+}
+```
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4577425.svg)](https://doi.org/10.5281/zenodo.4577425)
 ```TeX
