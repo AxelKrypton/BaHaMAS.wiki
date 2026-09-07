@@ -1,4 +1,4 @@
-:house: &nbsp; [Go to Home](home)
+:house: &nbsp; [[Go to Home|Home]]
 
 #### Using BaHaMAS
 
