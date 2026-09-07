@@ -1,7 +1,7 @@
 <div align=center>
 
 # Documentation for BaHaMAS v0.5.0
-<img src="images/DocumentationCover.png"  width="66%">
+<img src="https://github.com/AxelKrypton/BaHaMAS/wiki/images/DocumentationCover.png"  width="66%">
 
 </div>
 

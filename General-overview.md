@@ -15,7 +15,7 @@ However, because of the high computational cost, it is not enough to just let th
 A routinely work is rather needed and what has to be repeatedly done can be described using a [flowchart](https://en.wikipedia.org/wiki/Flowchart).
 
 <div align="center">
-  <img src="/images/FlowSimulation.png" width="600" alt="FlowSimulation">
+  <img src="https://github.com/AxelKrypton/BaHaMAS/wiki/images/FlowSimulation.png" width="600" alt="FlowSimulation">
 </div>
 &nbsp;
 
@@ -29,7 +29,7 @@ Moreover, resuming a simulation from a previous checkpoint requires some cleanin
 In principle, all these operations can be carried out when needed just editing, moving or deleting files.
 But if one considers that in a typical real project hundreds of simulations are run at the same time and all checked everyday, it should be clear that *working by hand is **deadly** uncomfortable and inefficient!*
 
-`BaHaMAS` offers an automatised implementation of each step described above, together with some useful features to keep under control the full project. 
+`BaHaMAS` offers an automatised implementation of each step described above, together with some useful features to keep under control the full project.
 Refer to the [Getting Started](/Getting-Started) section to discover them!
 Here in the following you can find some general design decision, which are important to know in order to use the software.
 
@@ -44,7 +44,7 @@ In order to deal effectively with the problem of changing the values of the phys
 In particular, **5 parameters** must be **contained in the path** and their values, which are extracted and used by `BaHaMAS`, need to appear in a given order and to match a fixed format.
 
 | Position | Parameter | Prefix | [Extended Reg. Ex.](https://en.wikipedia.org/wiki/Regular_expression#POSIX_basic_and_extended) |
-| :------: | :-------: | :----: | :------: | 
+| :------: | :-------: | :----: | :------: |
 |     0    | Number of flavours      | `Nf`   | `[0-9]([.][0-9])?` |
 |     1    | Purely imaginary &mu;   | `mui`  | `(0\|PiT|[0-9]{4}PiT)`         |
 |     2    | Bare quark mass         | `mass` or `k` | `[0-9]{4}`  |
@@ -73,14 +73,14 @@ This is especially convenient because it avoids to always have to specify the va
 <a href="#top">Go to top :arrow_up:</a>
 
 
-## The thermalisation procedure 
+## The thermalisation procedure
 
 In finite temperature LQCD, it is common to make a scan in temperature, running a set of simulations at different values of beta.
 Since the equilibrium probability distributions of the Markov chains will not be completely different using the same set of physical parameters and varying only beta by a small amount, it is often convenient (in terms of resources) to perform one single thermalisation from a random configuration at a particular beta and then re-thermalise at the other betas using as starting configuration the last one produced in the first thermalisation.
 Later on, the real configuration production can start, using if needed several replica (often referred to as *chains* in the following).
 
 <div align="center">
-  <img src="/images/Thermalisation.png" width="600" alt="Thermalisation">
+  <img src="https://github.com/AxelKrypton/BaHaMAS/wiki/images/Thermalisation.png" width="600" alt="Thermalisation">
 </div>
 &nbsp;
 
@@ -120,15 +120,15 @@ During the job submission or at the end of a simulation in the thermalisation ph
 This has been sketched in the following picture, about which any further comment should not be necessary.
 
 <div align="center">
-  <img src="/images/BetaFolderScheme.png" width="600" alt="BetaFolderScheme">
+  <img src="https://github.com/AxelKrypton/BaHaMAS/wiki/images/BetaFolderScheme.png" width="600" alt="BetaFolderScheme">
 </div>
 &nbsp;
 
 Thermalised configurations are stored using a fixed naming scheme, too.
 The physical parameters as well as the type of thermalisation are part of the file-name.
 Possible examples are
-* `conf.NfX_muiX_massXXXX_ntXX_nsXX_bX.XXXX_sXXXX_fromHot_trNr1000` 
-* `conf.NfX_muiX_massXXXX_ntXX_nsXX_bX.XXXX_sXXXX_fromConf_trNr5000` 
+* `conf.NfX_muiX_massXXXX_ntXX_nsXX_bX.XXXX_sXXXX_fromHot_trNr1000`
+* `conf.NfX_muiX_massXXXX_ntXX_nsXX_bX.XXXX_sXXXX_fromConf_trNr5000`
 
 where the number at the end is the number of the last produced trajectory.
 
@@ -155,7 +155,7 @@ Observe that the folder with the thermalised configurations can be put anywhere 
 The input file of the algorithm is copied from the submit-disk to the run-disk only to have one more copy of it.
 
 <div align="center">
-  <img src="/images/Run-Submit-Disks.png" width="600" alt="Disks">
+  <img src="https://github.com/AxelKrypton/BaHaMAS/wiki/images/Run-Submit-Disks.png" width="600" alt="Disks">
 </div>
 
 
