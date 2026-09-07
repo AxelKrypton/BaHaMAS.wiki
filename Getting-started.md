@@ -109,7 +109,7 @@ Few remarks are probably helpful.
     - global path from which jobs are run:<br>
       `${BHMAS_runDiskGlobalPath}/${BHMAS_projectSubpath}/${parametersPath}`
 
-  where `parametersPath` is [the parameters folder structure](General-overview#the-physical-parameters-in-the-path), i.e. `NfX/muiX/massXXXX/ntX/nsXX`.
+  where `parametersPath` is [[the parameters folder structure|General-overview#the-physical-parameters-in-the-path]], i.e. `NfX/muiX/massXXXX/ntX/nsXX`.
 
 * Inserting the value of a field in the setup procedure, the content of a **previous** field can be used with the `${...}` syntax, where `...` has to be substituted with the label of the field.
   For example, supposing we want to use the same disk to submit and run simulations, we can write `${BHMAS_submitDiskGlobalPath}` in the `BHMAS_runDiskGlobalPath` field, but **not the vice-versa**!
@@ -119,7 +119,7 @@ Few remarks are probably helpful.
   The reason behind not using a more advanced GUI is that often `BaHaMAS` is used on clusters and it is in general not guaranteed to have there very sophisticated programs and, actually, the more basic tools are used the better.
   Already, to somehow face this problem, we implemented the `--setup` option using two different tools ([`dialog`](https://linux.die.net/man/1/dialog) and [`whiptail`](https://linux.die.net/man/1/whiptail)).
   It could still happen that none of them is installed and you will be notified about that in case.
-  Then, either install one of them or follow the documentation for developer in order to [manually set up `BaHaMAS`](Technicalities) (a very very basic bash knowledge is needed to complete this manual procedure, it should not be a big deal).
+  Then, either install one of them or follow the documentation for developer in order to [[manually set up `BaHaMAS`|Technicalities]] (a very very basic bash knowledge is needed to complete this manual procedure, it should not be a big deal).
 
 * Some of the fields in the setup refer to default values which will be used if the correspondent command line option is not specified to overwrite them.
   For example, setting `BHMAS_walltime` to `7-00:00:00` will attribute 7 days as default duration of every submitted job.
@@ -149,7 +149,7 @@ Using it in a smart way allows to handle simulations in a very convenient and co
 |  `i`   | `[0-9]+(-[0-9]+)*` | Using this field, it is possible to specify the number of integration steps that have to be done on each timescale in the Molecular Dynamics part of the simulation. Specify the number of steps separated by a `-` **without spaces**. In this way also the number of time scales to be used will be specified. This field is **mandatory**. |
 |  `r`   | `([0-9]+\|last)` | **Optionally**, a resume directive can be given, which will be used only in `continue` or `continue-thermalization` modes. There are two possibilities. Using the string `rlast`, the simulation will be resumed from the last available long-term check-point. Specifying instead an integer number after the prefix `r`, the simulation will be brought back in history and it will be resumed from an older long-term checkpoint. More information can be found in the description of the `continue*` modes manual pages. |
 |  `g`   | `[1-9][0-9]*` | The `g` prefix stands for *goal*. It refers to the statistics that should be accumulated for a simulation. `BaHaMAS` internally uses this information to determine the number of trajectories to be put in the input file of the simulation. Clearly, it is an **optional** field. |
-|  `t`   | `[0-9]+([.][0-9]*)?` | This entry may be **optionally** used to specify an average time needed by the production software to finish one trajectory. If provided, `BaHaMAS` will automatically calculate the wall time to be put in the job-script file. Note that you do not need to put this entry on each line. If provided at least for one line in the betas file, `BaHaMAS` will assume, as time per trajectory for the betas without the `t` field, the specified time for the closest (uncommented) beta. If different times for different seeds are provided for the closest beta, the highest is used. **Attention:** Specifying a value for `BHMAS_walltime` in [the setup procedure](Getting-Started#setting-up-bahamas) or providing a wall time on the command line will make `BaHaMAS` ignore any `t` field provided in the betas file. |
+|  `t`   | `[0-9]+([.][0-9]*)?` | This entry may be **optionally** used to specify an average time needed by the production software to finish one trajectory. If provided, `BaHaMAS` will automatically calculate the wall time to be put in the job-script file. Note that you do not need to put this entry on each line. If provided at least for one line in the betas file, `BaHaMAS` will assume, as time per trajectory for the betas without the `t` field, the specified time for the closest (uncommented) beta. If different times for different seeds are provided for the closest beta, the highest is used. **Attention:** Specifying a value for `BHMAS_walltime` in [[the setup procedure\|Getting-started#setting-up-bahamas]] or providing a wall time on the command line will make `BaHaMAS` ignore any `t` field provided in the betas file. |
 |  `mp`  | `[0-9]\+,[0-9]\+` | This field can be specified **with CL2QCD and Wilson fermions only**. It enables _mass preconditioning_ using the number before the comma as integration steps on the third molecular dynamics timescale and the number after the comma as the decimal part of the preconditioning kappa. An example might be `22,1650` which wouldcorrespond to a preconditioning kappa of 0.165 and 22 integration steps. |
 |  `pf`  | `[1-9][0-9]*` | This field can be specified **with CL2QCD and staggered fermions only**. It allows to specify a potentially different number of pseudofermions per chain and to keep track of psudofermions usage in the betas file. How this interacts with the `--pf` command line option is explained in the manual page of each execution mode. |
 
@@ -270,7 +270,7 @@ This can become quite annoying and it can be easily done by `BaHaMAS` alone.
 Just use the **`--local`** option in order to filter the database using the parameters contained in the path.
 At the moment, this option requires *all* parameters to be extracted from the path.
 Said differently, it has to be used from the innermost directory (i.e. from where the betas folder are present).  
-The last updated database per day is stored in the `BHMAS_databaseGlobalPath` folder specifying in the [`BaHaMAS` setup](Getting-started#setting-up-bahamas).
+The last updated database per day is stored in the `BHMAS_databaseGlobalPath` folder specifying in the [[`BaHaMAS` setup|Getting-started#setting-up-bahamas]].
 It could be necessary, to display not the most recently produced database, but a previous one.
 To do so, use the **`--file`** option followed by the name of the file containing the database you wish to display.
 

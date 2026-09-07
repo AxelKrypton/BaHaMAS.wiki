@@ -9,7 +9,7 @@ If you plan to become a new developer of `BaHaMAS`, be sure to invest some time 
 
 * You must not be a bash guru to change some `BaHaMAS` code. However, it is encouraged to have some confidence with Bash. You can refer to [this bash lecture](https://github.com/AxelKrypton/Bash_lecture_2020), which by the way was offered by the same author of `BaHaMAS`.
 * Although this is not 100% adopted in `BaHaMAS`, have a look to [the Google shell style guide](https://google.github.io/styleguide/shellguide.html): You will find lots of wisdom there.
-* Exploring the existing code is probably the best way to start. Read this Wiki in detail and refer to the [code structure description](Code-Structure) before/while reading the code.
+* Exploring the existing code is probably the best way to start. Read this Wiki in detail and refer to the [[code structure description|Code-Structure]] before/while reading the code.
 
 ### Existing flow rules
 
@@ -56,4 +56,4 @@ Every developer has its style and it is hard to change it when it comes to writi
 * Try to limit braking changes for users. In any case, all changes that are somehow relevant for the user deserve to be mentioned in the CHANGELOG file.
 * Keep in mind that renaming `setup` variables is automatically a breaking change for the users.
 * If you add new features or improve/change existing one, always keep an eye on documentation. The Wiki pages are pretty abstract and general and, hence, it might be unnecessary to change them frequently (try to respect this idea). On the other hand, each manual page of execution modes must be kept up-to-date. You will find further instructions in the README file in the manual pages folder. **Read it carefully to know what to do!**
-* **Strive to respect the [philosophy behind the code](home#the-philosophy-behind-the-code).** If you notice that something can be improved, feel free or rather morally obliged to change it. If you really have no time for that, open an issue describing your idea in a way that any other developer can take over the work at a later stage.
+* **Strive to respect the [[philosophy behind the code|Home#the-philosophy-behind-the-code]].** If you notice that something can be improved, feel free or rather morally obliged to change it. If you really have no time for that, open an issue describing your idea in a way that any other developer can take over the work at a later stage.
