@@ -1,5 +1,10 @@
 
-[[_TOC_]]
+- [The basic idea](#the-basic-idea)
+- [The physical parameters in the path](#the-physical-parameters-in-the-path)
+- [The beta values](#the-beta-values)
+- [The thermalisation procedure](#the-thermalisation-procedure)
+- [The beta folder naming scheme](#the-beta-folder-naming-scheme)
+- [The submit- and the run- disks](#the-submit--and-the-run--disks)
 
 ---
 

@@ -1,4 +1,12 @@
-[[_TOC_]]
+- [The command line options](#the-command-line-options)
+- [Setting up BaHaMAS](#setting-up-bahamas)
+- [The betas file](#the-betas-file)
+    - [Resuming a simulation](#resuming-a-simulation)
+- [Getting the simulation status](#getting-the-simulation-status)
+- [Getting the project overview](#getting-the-project-overview)
+    - [Displaying and filtering the database](#displaying-and-filtering-the-database)
+    - [Updating the database](#updating-the-database)
+    - [Report and show from the database](#report-and-show-from-the-database)
 
 ## The command line options
 
@@ -22,7 +30,7 @@ This allows to make `BaHaMAS` use a different software as that specified in the 
 
 Manual pages have been written for all execution modes and using the `--help` option after any mode will open the corresponding manual page.
 The user environment can also be modified during the setup to offer the possibility to run the `man` command to access the `BaHaMAS` documentation (e.g. `man BaHaMAS` or `man BaHaMAS-continue`).
-Manual pages are also available as `.md` files [in the repository](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/BaHaMAS/-/tree/develop/Manual_Pages) and can then also be read directly in the browser. To reduce the possibility of inconsistent information, we prefer not to report here a detailed description of available options and we refer to the manual pages for more information.
+Manual pages are also available as `.md` files [in the repository](https://github.com/AxelKrypton/BaHaMAS/tree/develop/Manual_Pages) and can then also be read directly in the browser. To reduce the possibility of inconsistent information, we prefer not to report here a detailed description of available options and we refer to the manual pages for more information.
 
 
 ## Setting up BaHaMAS
@@ -170,7 +178,7 @@ where all the fields have been specified but beta `5.434` has been out commented
 #### Resuming a simulation
 
 Due to several possibilities implemented in `BaHaMAS` about how to specify the measurements to be done while resuming a simulation, the user could be a bit confused about how these alternatives interact and which one has the priority.
-A detailed description can be found in the [manual pages](https://gitlab.itp.uni-frankfurt.de/lattice-qcd/ag-philipsen/BaHaMAS/-/tree/develop/Manual_Pages) of the `continue` and `continue-thermalization` modes.
+A detailed description can be found in the [manual pages](https://github.com/AxelKrypton/BaHaMAS/tree/develop/Manual_Pages) of the `continue` and `continue-thermalization` modes.
 
 <a href="#top">Go to top :arrow_up:</a>
 

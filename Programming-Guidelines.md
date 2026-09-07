@@ -1,4 +1,7 @@
-[[_TOC_]]
+- [Before starting](#before-starting)
+- [Existing flow rules](#existing-flow-rules)
+- [Programming Guidelines: Important not to forget](#programming-guidelines-important-not-to-forget)
+- [Refactoring or adding new code](#refactoring-or-adding-new-code)
 
 ### Before starting
 
